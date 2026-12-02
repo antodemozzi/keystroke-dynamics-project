@@ -1,0 +1,1 @@
+print("ecco lo script")
