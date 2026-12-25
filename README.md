@@ -26,6 +26,4 @@ pip install pandas matplotlib
 python script.py
 ```
 
-## Status
 
-Work in progress. The script currently explores one keystroke file (first rows, basic statistics and a histogram of hold times). The classifier and the attack are not implemented yet.
